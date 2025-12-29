@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <p id="welcome-message"></p>
+        <div>
+            <button id="leaderboard-btn">Leaderboard</button>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </div>
+    <h1>Memory Card Game</h1>
+    <div id="game-stats">
+        <div>Level: <span id="level">1</span></div>
+        <div>Time: <span id="time">0</span>s</div>
+        <div>Score: <span id="score">0</span></div>
+    </div>
+    <div id="game-board"></div>
+    <div class="game-controls">
+        <button id="hint-btn">Hint (<span id="hint-count">3</span>)</button>
+        <button id="restart-btn">Restart Game</button>
+    </div>
+    <script src="script.js"></script>
+
+    <div id="leaderboard-modal" class="modal">
+        <div class="modal-content">
+            <h2>Leaderboard</h2>
+            <ol id="leaderboard-list"></ol>
+            <div class="modal-actions">
+                <button id="clear-leaderboard-btn">Clear Leaderboard</button>
+                <button id="close-modal-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="score-card-modal" class="modal">
+        <div class="modal-content">
+            <h2>Game Over!</h2>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <p>Time Taken: <span id="final-time">0</span>s</p>
+            <p>Levels Completed: <span id="final-level">0</span></p>
+            <div class="modal-actions">
+                <button id="play-again-btn">Play Again</button>
+                <button id="view-leaderboard-from-scorecard-btn">View Leaderboard</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
